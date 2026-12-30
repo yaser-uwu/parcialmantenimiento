@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="parcialmantenimiento:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/parcialmantenimiento_jar</output-path>
+    <root id="archive" name="parcialmantenimiento.jar">
+      <element id="module-output" name="parcialmantenimiento" />
+    </root>
+  </artifact>
+</component>
